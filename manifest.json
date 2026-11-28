@@ -1,0 +1,17 @@
+{
+  "app": "tessera",
+  "channels": {
+    "pc": {
+      "version": "0.0.0",
+      "url": "",
+      "sha256": "",
+      "signature": ""
+    },
+    "android": {
+      "version": "0.0.0",
+      "url": "",
+      "sha256": "",
+      "signature": ""
+    }
+  }
+}
