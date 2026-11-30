@@ -2,10 +2,10 @@
   "app": "tessera",
   "channels": {
     "pc": {
-      "version": "0.3.0",
-      "url": "https://github.com/CantinP/tessera-releases/releases/download/v0.3.0/Tessera-Setup-0.3.0.exe",
-      "sha256": "fabb5c7347d5eac3aa9d33f9979c6b552a1a43ec8e22ae0cbac6f7adeb9c3b54",
-      "signature": "yxDKIyiZEmfeXtKRa/Ioa5spDYRvT7URkg/eJwHcDyD1gNNorhIYU4ysZ3VHyPzXLHMEkwo2P7UoC7YtmRXUBg=="
+      "version": "0.3.1",
+      "url": "https://github.com/CantinP/tessera-releases/releases/download/v0.3.1/Tessera-Setup-0.3.1.exe",
+      "sha256": "9d85a3bf5ba729d5527b52ff4c15a00944fe99f0bae23553235c39984ed38e83",
+      "signature": "ZMX0yGdvyTDWzQQdS+S/72M1+rI07XznpG3eNX+kXSq0M43dp+dcgjFeWdNCDnreBgefCJN3S50XR9C172XHAA=="
     },
     "android": {
       "version": "0.3.0",
