@@ -8,10 +8,10 @@
       "signature": "2IMLtGsYh1hnxo5uJp08h/FdfKs8xktS+YKvhKZTQDYwuh7z5IzfayWxT9McgLggHnfm3pg7LVIlh3Fe/lu2Cg=="
     },
     "android": {
-      "version": "0.0.0",
-      "url": "",
-      "sha256": "",
-      "signature": ""
+      "version": "0.1.0",
+      "url": "https://github.com/CantinP/tessera-releases/releases/download/android-v0.1.0/tessera-0.1.0.apk",
+      "sha256": "06cf4808ba01d28b739ad77d059e8c8351be2755886a6da8d3a8fbd69478eb47",
+      "signature": "3OWdgIwC0aGFOOhE+3ZLlcqMBWof9E5BUvZXRs7ew8ptRR5PF4PzdNnEf7CPIG6WtAl2DEaOM2ipRbcR2aTKBw=="
     }
   }
 }
