@@ -8,10 +8,10 @@
       "signature": "NIdObhnjP7FciQ/jV74YhhsNd/tK99gYy8gwg5VH6tFd908MGKEwUJpy/O4OJ+8/+fditHx+GU5AbFDsF36rDQ=="
     },
     "android": {
-      "version": "0.3.0",
-      "url": "https://github.com/CantinP/tessera-releases/releases/download/android-v0.3.0/tessera-0.3.0.apk",
-      "sha256": "b3f97890cf057a52e6fd4ee050a1953a4ed96699251a4c3e23f2e305b1cbe04d",
-      "signature": "o9aeE1fioQn4q/cA15y0mzV3jSZtM+0ohp5JNCCk1OKiUwnpwNrivYMTJBDo5MmIkXwEoyYQaLzQPeWDillRCA=="
+      "version": "0.4.0",
+      "url": "https://github.com/CantinP/tessera-releases/releases/download/android-v0.4.0/tessera-0.4.0.apk",
+      "sha256": "0d08eab5f38a5ebde52ba78631d5f9e5177b6aaaca51ce8b1785e9fbe7aeb46e",
+      "signature": "k0otBuZjnDE/+zgHI/Gl26u0UTap8T0VaBON+84vGNpwH+MExwyGhnijEqBjp0+JwFO9iUqzJyNOHl3rfoZyCA=="
     }
   }
 }
